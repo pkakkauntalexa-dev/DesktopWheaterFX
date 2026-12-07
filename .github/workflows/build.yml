@@ -1,0 +1,31 @@
+name: Build Desktop Weather FX
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [ "main", "master" ]
+
+jobs:
+  build:
+    runs-on: windows-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup .NET
+        uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: 8.0.x
+
+      - name: Publish Windows EXE
+        run: dotnet publish DesktopWeatherFX.csproj -c Release -r win-x64 --self-contained true -p:PublishSingleFile=true -p:IncludeNativeLibrariesForSelfExtract=true -o publish
+
+      - name: Package ZIP
+        shell: pwsh
+        run: Compress-Archive -Path publish\* -DestinationPath DesktopWeatherFX-win-x64.zip -Force
+
+      - name: Upload artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: DesktopWeatherFX-win-x64
+          path: DesktopWeatherFX-win-x64.zip
