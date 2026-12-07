@@ -776,7 +776,7 @@ public sealed class WeatherEngine
             byte alpha = (byte)Math.Clamp(180 * (1 - ripple.Age / 2.2), 0, 180);
             var pen = new Pen(new SolidColorBrush(Color.FromArgb(alpha, 205, 245, 255)), 1.6);
             dc.DrawEllipse(null, pen, ripple.Center, radius, radius * .32);
-            dc.DrawEllipse(null, new Pen(new SolidColorBrush(Color.FromArgb(alpha / 2, 205, 245, 255)), 1),
+            dc.DrawEllipse(null, new Pen(new SolidColorBrush(Color.FromArgb((byte)(alpha / 2), 205, 245, 255)), 1),
                 ripple.Center, radius * .68, radius * .23);
         }
     }
