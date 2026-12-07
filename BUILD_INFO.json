@@ -1,0 +1,173 @@
+{
+  "product": "Desktop Weather FX",
+  "version": "0.9.0-working-build",
+  "target": "Windows 10/11 x64",
+  "framework": ".NET 8 WPF",
+  "effects": [
+    [
+      "snow",
+      "Снегопад"
+    ],
+    [
+      "heavy_snow",
+      "Сильный снегопад"
+    ],
+    [
+      "blizzard",
+      "Метель"
+    ],
+    [
+      "gust_snow",
+      "Порывы ветра со снегом"
+    ],
+    [
+      "snow_accumulation",
+      "Накопление снега"
+    ],
+    [
+      "snowdrifts",
+      "Сугробы"
+    ],
+    [
+      "snowballs",
+      "Снежки"
+    ],
+    [
+      "snowmen",
+      "Снеговики"
+    ],
+    [
+      "frost",
+      "Иней"
+    ],
+    [
+      "freezing_drops",
+      "Замерзающие капли"
+    ],
+    [
+      "ice_patterns",
+      "Ледяные узоры"
+    ],
+    [
+      "sakura",
+      "Цветение сакуры"
+    ],
+    [
+      "petals",
+      "Падающие лепестки"
+    ],
+    [
+      "pollen_spring",
+      "Весенняя пыльца"
+    ],
+    [
+      "dandelion",
+      "Пух одуванчиков"
+    ],
+    [
+      "spring_drizzle",
+      "Весенняя морось"
+    ],
+    [
+      "dew",
+      "Роса"
+    ],
+    [
+      "spring_breeze",
+      "Весенний ветерок"
+    ],
+    [
+      "sun_dust",
+      "Пыль в солнечных лучах"
+    ],
+    [
+      "cottonwood",
+      "Тополиный пух"
+    ],
+    [
+      "pollen_summer",
+      "Летняя пыльца"
+    ],
+    [
+      "insects",
+      "Летающие насекомые"
+    ],
+    [
+      "fireflies",
+      "Светлячки"
+    ],
+    [
+      "heat_shimmer",
+      "Марево жары"
+    ],
+    [
+      "summer_breeze",
+      "Летний ветерок"
+    ],
+    [
+      "leaves",
+      "Падающие листья"
+    ],
+    [
+      "colorful_leaves",
+      "Разноцветные листья"
+    ],
+    [
+      "gust_wind",
+      "Порывы ветра"
+    ],
+    [
+      "leaf_piles",
+      "Кучи листьев"
+    ],
+    [
+      "drizzle",
+      "Мелкий дождь"
+    ],
+    [
+      "autumn_fog",
+      "Осенний туман"
+    ],
+    [
+      "rain",
+      "Дождь"
+    ],
+    [
+      "downpour",
+      "Ливень"
+    ],
+    [
+      "thunderstorm",
+      "Гроза"
+    ],
+    [
+      "lightning",
+      "Молнии"
+    ],
+    [
+      "fog",
+      "Туман"
+    ],
+    [
+      "water_drops",
+      "Капли воды"
+    ],
+    [
+      "streaming_drops",
+      "Стекающие капли"
+    ],
+    [
+      "puddles",
+      "Лужи"
+    ],
+    [
+      "condensation",
+      "Конденсат"
+    ],
+    [
+      "wind",
+      "Ветер"
+    ]
+  ],
+  "build": "GitHub Actions / Windows runner / self-contained single-file"
+}
