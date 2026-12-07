@@ -15,14 +15,19 @@ public static class SettingsStore
         {
             if (File.Exists(FilePath))
             {
-                var value = JsonSerializer.Deserialize<AppSettings>(File.ReadAllText(FilePath));
-                if (value is not null) return Normalize(value);
+                var loaded = JsonSerializer.Deserialize<AppSettings>(File.ReadAllText(FilePath));
+                if (loaded is not null) return Normalize(loaded);
             }
         }
         catch { }
+
         var fresh = new AppSettings();
-        foreach (var def in EffectCatalog.All)
-            fresh.Effects[def.Id] = new EffectSetting { Enabled = def.Id == "snow", Intensity = 65 };
+        foreach (var effect in EffectCatalog.All)
+            fresh.Effects[effect.Id] = new EffectSetting
+            {
+                Enabled = effect.Id is "snow" or "snow_accumulation" or "puddles",
+                Intensity = 65
+            };
         return fresh;
     }
 
@@ -31,7 +36,8 @@ public static class SettingsStore
         try
         {
             Directory.CreateDirectory(Folder);
-            File.WriteAllText(FilePath, JsonSerializer.Serialize(settings, new JsonSerializerOptions { WriteIndented = true }));
+            File.WriteAllText(FilePath, JsonSerializer.Serialize(settings,
+                new JsonSerializerOptions { WriteIndented = true }));
         }
         catch { }
     }
@@ -39,11 +45,13 @@ public static class SettingsStore
     private static AppSettings Normalize(AppSettings value)
     {
         value.Effects ??= new();
-        foreach (var def in EffectCatalog.All)
-            if (!value.Effects.ContainsKey(def.Id))
-                value.Effects[def.Id] = new EffectSetting();
+        foreach (var effect in EffectCatalog.All)
+            if (!value.Effects.ContainsKey(effect.Id))
+                value.Effects[effect.Id] = new EffectSetting();
+
         value.Fps = Math.Clamp(value.Fps, 20, 120);
         value.Wind = Math.Clamp(value.Wind, -5, 5);
+        value.AudioVolume = Math.Clamp(value.AudioVolume, 0, 1);
         return value;
     }
 }

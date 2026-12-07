@@ -1,173 +1,183 @@
 {
-  "product": "Desktop Weather FX",
-  "version": "0.9.0-working-build",
+  "name": "Desktop Weather FX",
+  "version": "1.0.0-rc1",
   "target": "Windows 10/11 x64",
-  "framework": ".NET 8 WPF",
+  "framework": ".NET 8 WPF self-contained",
+  "effect_count": 41,
   "effects": [
-    [
-      "snow",
-      "Снегопад"
-    ],
-    [
-      "heavy_snow",
-      "Сильный снегопад"
-    ],
-    [
-      "blizzard",
-      "Метель"
-    ],
-    [
-      "gust_snow",
-      "Порывы ветра со снегом"
-    ],
-    [
-      "snow_accumulation",
-      "Накопление снега"
-    ],
-    [
-      "snowdrifts",
-      "Сугробы"
-    ],
-    [
-      "snowballs",
-      "Снежки"
-    ],
-    [
-      "snowmen",
-      "Снеговики"
-    ],
-    [
-      "frost",
-      "Иней"
-    ],
-    [
-      "freezing_drops",
-      "Замерзающие капли"
-    ],
-    [
-      "ice_patterns",
-      "Ледяные узоры"
-    ],
-    [
-      "sakura",
-      "Цветение сакуры"
-    ],
-    [
-      "petals",
-      "Падающие лепестки"
-    ],
-    [
-      "pollen_spring",
-      "Весенняя пыльца"
-    ],
-    [
-      "dandelion",
-      "Пух одуванчиков"
-    ],
-    [
-      "spring_drizzle",
-      "Весенняя морось"
-    ],
-    [
-      "dew",
-      "Роса"
-    ],
-    [
-      "spring_breeze",
-      "Весенний ветерок"
-    ],
-    [
-      "sun_dust",
-      "Пыль в солнечных лучах"
-    ],
-    [
-      "cottonwood",
-      "Тополиный пух"
-    ],
-    [
-      "pollen_summer",
-      "Летняя пыльца"
-    ],
-    [
-      "insects",
-      "Летающие насекомые"
-    ],
-    [
-      "fireflies",
-      "Светлячки"
-    ],
-    [
-      "heat_shimmer",
-      "Марево жары"
-    ],
-    [
-      "summer_breeze",
-      "Летний ветерок"
-    ],
-    [
-      "leaves",
-      "Падающие листья"
-    ],
-    [
-      "colorful_leaves",
-      "Разноцветные листья"
-    ],
-    [
-      "gust_wind",
-      "Порывы ветра"
-    ],
-    [
-      "leaf_piles",
-      "Кучи листьев"
-    ],
-    [
-      "drizzle",
-      "Мелкий дождь"
-    ],
-    [
-      "autumn_fog",
-      "Осенний туман"
-    ],
-    [
-      "rain",
-      "Дождь"
-    ],
-    [
-      "downpour",
-      "Ливень"
-    ],
-    [
-      "thunderstorm",
-      "Гроза"
-    ],
-    [
-      "lightning",
-      "Молнии"
-    ],
-    [
-      "fog",
-      "Туман"
-    ],
-    [
-      "water_drops",
-      "Капли воды"
-    ],
-    [
-      "streaming_drops",
-      "Стекающие капли"
-    ],
-    [
-      "puddles",
-      "Лужи"
-    ],
-    [
-      "condensation",
-      "Конденсат"
-    ],
-    [
-      "wind",
-      "Ветер"
-    ]
+    {
+      "id": "snow",
+      "name": "Снегопад"
+    },
+    {
+      "id": "heavy_snow",
+      "name": "Сильный снегопад"
+    },
+    {
+      "id": "blizzard",
+      "name": "Метель"
+    },
+    {
+      "id": "gust_snow",
+      "name": "Порывы ветра со снегом"
+    },
+    {
+      "id": "snow_accumulation",
+      "name": "Накопление снега"
+    },
+    {
+      "id": "snowdrifts",
+      "name": "Сугробы"
+    },
+    {
+      "id": "snowballs",
+      "name": "Снежки"
+    },
+    {
+      "id": "snowmen",
+      "name": "Снеговики"
+    },
+    {
+      "id": "frost",
+      "name": "Иней"
+    },
+    {
+      "id": "freezing_drops",
+      "name": "Замерзающие капли"
+    },
+    {
+      "id": "ice_patterns",
+      "name": "Ледяные узоры"
+    },
+    {
+      "id": "sakura",
+      "name": "Цветение сакуры"
+    },
+    {
+      "id": "petals",
+      "name": "Падающие лепестки"
+    },
+    {
+      "id": "pollen_spring",
+      "name": "Весенняя пыльца"
+    },
+    {
+      "id": "dandelion",
+      "name": "Пух одуванчиков"
+    },
+    {
+      "id": "spring_drizzle",
+      "name": "Весенняя морось"
+    },
+    {
+      "id": "dew",
+      "name": "Роса"
+    },
+    {
+      "id": "spring_breeze",
+      "name": "Весенний ветерок"
+    },
+    {
+      "id": "sun_dust",
+      "name": "Пыль в солнечных лучах"
+    },
+    {
+      "id": "cottonwood",
+      "name": "Тополиный пух"
+    },
+    {
+      "id": "pollen_summer",
+      "name": "Летняя пыльца"
+    },
+    {
+      "id": "insects",
+      "name": "Летающие насекомые"
+    },
+    {
+      "id": "fireflies",
+      "name": "Светлячки"
+    },
+    {
+      "id": "heat_shimmer",
+      "name": "Марево жары"
+    },
+    {
+      "id": "summer_breeze",
+      "name": "Летний ветерок"
+    },
+    {
+      "id": "leaves",
+      "name": "Падающие листья"
+    },
+    {
+      "id": "colorful_leaves",
+      "name": "Разноцветные листья"
+    },
+    {
+      "id": "gust_wind",
+      "name": "Порывы ветра"
+    },
+    {
+      "id": "leaf_piles",
+      "name": "Кучи листьев"
+    },
+    {
+      "id": "drizzle",
+      "name": "Мелкий дождь"
+    },
+    {
+      "id": "autumn_fog",
+      "name": "Осенний туман"
+    },
+    {
+      "id": "rain",
+      "name": "Дождь"
+    },
+    {
+      "id": "downpour",
+      "name": "Ливень"
+    },
+    {
+      "id": "thunderstorm",
+      "name": "Гроза"
+    },
+    {
+      "id": "lightning",
+      "name": "Молнии"
+    },
+    {
+      "id": "fog",
+      "name": "Туман"
+    },
+    {
+      "id": "water_drops",
+      "name": "Капли воды"
+    },
+    {
+      "id": "streaming_drops",
+      "name": "Стекающие капли"
+    },
+    {
+      "id": "puddles",
+      "name": "Лужи"
+    },
+    {
+      "id": "condensation",
+      "name": "Конденсат"
+    },
+    {
+      "id": "wind",
+      "name": "Ветер"
+    }
   ],
-  "build": "GitHub Actions / Windows runner / self-contained single-file"
+  "interaction": [
+    "selective overlay hit-testing",
+    "drag snow particles and snowpack",
+    "right-click snowball",
+    "Ctrl+left click snowman",
+    "water hover/click ripples",
+    "water drain toggle",
+    "snow clearing toggle"
+  ],
+  "build": "GitHub Actions / Windows runner / self-contained single-file / GitHub Release"
 }
